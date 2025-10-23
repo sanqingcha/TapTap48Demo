@@ -1,0 +1,10 @@
+/.idea/
+/.vs/
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Saved/  
+Plugins/
+BaseTemplate.sln.DotSettings.user
+BaseTemplate.sln
